@@ -1,0 +1,25 @@
+{
+  "name": "DSR বিক্রয় হিসাব",
+  "short_name": "DSR Stock",
+  "description": "Card, SIM & Kit Sales Ledger",
+  "start_url": "https://dsrstock.blogspot.com/#sale",
+  "scope": "https://dsrstock.blogspot.com/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "https://moutusibd98.github.io/dsr-pwa/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://moutusibd98.github.io/dsr-pwa/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
